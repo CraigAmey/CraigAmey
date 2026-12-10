@@ -1,6 +1,6 @@
 # Hi, I'm Craig Amey
 
-I work out why complex systems fail and design the fix, across hardware and software. My career runs from chip and board design through EDA tools to site reliability for VMware Cloud on AWS.
+I design and analyze complex systems, across hardware and software. My career runs from chip and board design through EDA tools to site reliability for VMware Cloud on AWS.
 
 Since 2026 I build complete applications by directing AI. I set the architecture and requirements, and Claude Code and Claude Cowork write the code.
 
